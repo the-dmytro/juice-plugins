@@ -1,0 +1,19 @@
+{
+  "name": "juice-plugins",
+  "owner": {
+    "name": "the-dmytro"
+  },
+  "metadata": {
+    "description": "Juice (tryjuice.ai) taste-model plugin for Grok Build (formerly Cursor), packaged as a plugin marketplace."
+  },
+  "plugins": [
+    {
+      "name": "juice",
+      "source": "plugins/chatgpt/juice",
+      "description": "Juice designs websites, app screens, emails and slides with real taste.",
+      "version": "1.0.0",
+      "category": "design",
+      "homepage": "https://tryjuice.ai/platform/docs/agents"
+    }
+  ]
+}

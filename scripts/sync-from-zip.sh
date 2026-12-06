@@ -27,4 +27,4 @@ find "$dest" -name .DS_Store -delete
 
 version="$(sed -n 's/.*"version": *"\([^"]*\)".*/\1/p' "$dest/plugin.json" | head -n1)"
 echo "Synced $variant plugin (version $version) into $dest"
-echo "Remember to bump the version in .claude-plugin/marketplace.json if it changed."
+echo "Remember to bump the version in .claude-plugin/marketplace.json and .cursor-plugin/marketplace.json if it changed."
