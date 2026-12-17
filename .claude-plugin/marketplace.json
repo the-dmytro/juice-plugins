@@ -11,7 +11,7 @@
       "name": "juice",
       "source": "./plugins/claude/juice",
       "description": "Juice designs websites, app screens, emails and slides with real taste.",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "category": "design",
       "homepage": "https://tryjuice.ai/platform/docs/agents"
     }
