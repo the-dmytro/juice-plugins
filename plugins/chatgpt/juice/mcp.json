@@ -3,7 +3,24 @@
   "mcpServers": {
     "juice": {
       "type": "streamable-http",
-      "url": "https://api.tryjuice.ai/mcp"
+      "url": "https://api.tryjuice.ai/mcp",
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "oauth",
+            "authorizationServerBase": "https://api.tryjuice.ai",
+            "authorizationUrl": "https://api.tryjuice.ai/oauth/authorize",
+            "tokenUrl": "https://api.tryjuice.ai/oauth/token",
+            "resource": "https://api.tryjuice.ai/mcp",
+            "baseScopes": [
+              "mcp:tools"
+            ],
+            "client": {
+              "mode": "cimd"
+            }
+          }
+        }
+      }
     }
   }
 }
